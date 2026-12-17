@@ -1,38 +1,24 @@
 {
-  "last_updated": "2026-12-16T23:26:55.056001Z",
+  "last_updated": "2026-12-17T01:40:33.715347Z",
   "osney_lock": {
-    "level": 0.088,
-    "timestamp": "2026-12-16T23:00:00Z"
+    "level": 0.078,
+    "timestamp": "2026-12-17T01:15:00Z"
   },
   "godstow_lock": {
-    "level": 1.822,
-    "timestamp": "2026-12-16T23:00:00Z"
+    "level": 1.808,
+    "timestamp": "2026-12-17T01:15:00Z"
   },
   "farmoor": {
-    "flow": 11.265,
-    "timestamp": "2026-12-16T23:00:00Z"
+    "flow": 11.263,
+    "timestamp": "2026-12-17T01:15:00Z"
   },
-  "differential": 1.734,
-  "flow": 0.10400000000000009,
-  "flow_2h_ago": 0.10699999999999998,
+  "differential": 1.73,
+  "flow": 0.10000000000000009,
+  "flow_2h_ago": 0.10299999999999998,
   "flow_trend": "Stable",
-  "avg_rainfall_24h": 8.38222222222222,
-  "avg_rainfall_7d": 12.757777777777774,
+  "avg_rainfall_24h": 7.865555555555551,
+  "avg_rainfall_7d": 12.77777777777777,
   "weather_forecast": [
-    {
-      "time": "2026-12-16T23:00",
-      "temperature": 6.0,
-      "precipitation": 0.0,
-      "precipitation_probability": null,
-      "weather_code": 3
-    },
-    {
-      "time": "2026-12-17T00:00",
-      "temperature": 6.0,
-      "precipitation": 0.0,
-      "precipitation_probability": null,
-      "weather_code": 3
-    },
     {
       "time": "2026-12-17T01:00",
       "temperature": 6.0,
@@ -186,13 +172,23 @@
       "precipitation": 0.0,
       "precipitation_probability": null,
       "weather_code": 3
+    },
+    {
+      "time": "2026-12-17T23:00",
+      "temperature": 8.7,
+      "precipitation": 0.0,
+      "precipitation_probability": null,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-18T00:00",
+      "temperature": 8.8,
+      "precipitation": 0.0,
+      "precipitation_probability": null,
+      "weather_code": 3
     }
   ],
   "rainfall_forecast_3d": [
-    {
-      "date": "2026-12-16",
-      "precipitation": 0.002564102564102564
-    },
     {
       "date": "2026-12-17",
       "precipitation": 0.048717948717948725
@@ -200,14 +196,18 @@
     {
       "date": "2026-12-18",
       "precipitation": 5.015384615384614
+    },
+    {
+      "date": "2026-12-19",
+      "precipitation": 5.576923076923076
     }
   ],
-  "ensemble_rainfall_24h_mean": 0.03076923076923077,
+  "ensemble_rainfall_24h_mean": 0.12307692307692308,
   "ensemble_rainfall_24h_p10": 0.0,
-  "ensemble_rainfall_24h_p90": 0.1,
-  "ensemble_rainfall_72h_mean": 10.476923076923075,
-  "ensemble_rainfall_72h_p10": 6.359999999999998,
-  "ensemble_rainfall_72h_p90": 15.98,
+  "ensemble_rainfall_24h_p90": 0.4,
+  "ensemble_rainfall_72h_mean": 10.807692307692307,
+  "ensemble_rainfall_72h_p10": 6.359999999999999,
+  "ensemble_rainfall_72h_p90": 16.560000000000002,
   "ourcs_godstow_flag": {
     "reach": "godstow",
     "status": "X",
@@ -229,6 +229,42 @@
     "set_by": "James Bennett"
   },
   "godstow_history": [
+    {
+      "timestamp": "2026-12-17T01:15:00Z",
+      "value": 1.808
+    },
+    {
+      "timestamp": "2026-12-17T01:00:00Z",
+      "value": 1.809
+    },
+    {
+      "timestamp": "2026-12-17T00:45:00Z",
+      "value": 1.812
+    },
+    {
+      "timestamp": "2026-12-17T00:30:00Z",
+      "value": 1.814
+    },
+    {
+      "timestamp": "2026-12-17T00:15:00Z",
+      "value": 1.815
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "value": 1.817
+    },
+    {
+      "timestamp": "2026-12-16T23:45:00Z",
+      "value": 1.818
+    },
+    {
+      "timestamp": "2026-12-16T23:30:00Z",
+      "value": 1.819
+    },
+    {
+      "timestamp": "2026-12-16T23:15:00Z",
+      "value": 1.821
+    },
     {
       "timestamp": "2026-12-16T23:00:00Z",
       "value": 1.822
@@ -5564,45 +5600,45 @@
     {
       "timestamp": "2026-12-03T01:45:00Z",
       "value": 1.83
-    },
-    {
-      "timestamp": "2026-12-03T01:30:00Z",
-      "value": 1.827
-    },
-    {
-      "timestamp": "2026-12-03T01:15:00Z",
-      "value": 1.827
-    },
-    {
-      "timestamp": "2026-12-03T01:00:00Z",
-      "value": 1.826
-    },
-    {
-      "timestamp": "2026-12-03T00:45:00Z",
-      "value": 1.824
-    },
-    {
-      "timestamp": "2026-12-03T00:30:00Z",
-      "value": 1.822
-    },
-    {
-      "timestamp": "2026-12-03T00:15:00Z",
-      "value": 1.821
-    },
-    {
-      "timestamp": "2026-12-03T00:00:00Z",
-      "value": 1.82
-    },
-    {
-      "timestamp": "2026-12-02T23:45:00Z",
-      "value": 1.819
-    },
-    {
-      "timestamp": "2026-12-02T23:30:00Z",
-      "value": 1.817
     }
   ],
   "osney_history": [
+    {
+      "timestamp": "2026-12-17T01:15:00Z",
+      "value": 0.078
+    },
+    {
+      "timestamp": "2026-12-17T01:00:00Z",
+      "value": 0.079
+    },
+    {
+      "timestamp": "2026-12-17T00:45:00Z",
+      "value": 0.08
+    },
+    {
+      "timestamp": "2026-12-17T00:30:00Z",
+      "value": 0.082
+    },
+    {
+      "timestamp": "2026-12-17T00:15:00Z",
+      "value": 0.083
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "value": 0.084
+    },
+    {
+      "timestamp": "2026-12-16T23:45:00Z",
+      "value": 0.086
+    },
+    {
+      "timestamp": "2026-12-16T23:30:00Z",
+      "value": 0.086
+    },
+    {
+      "timestamp": "2026-12-16T23:15:00Z",
+      "value": 0.087
+    },
     {
       "timestamp": "2026-12-16T23:00:00Z",
       "value": 0.088
@@ -10938,45 +10974,45 @@
     {
       "timestamp": "2026-12-03T01:45:00Z",
       "value": -0.005
-    },
-    {
-      "timestamp": "2026-12-03T01:30:00Z",
-      "value": 0.005
-    },
-    {
-      "timestamp": "2026-12-03T01:15:00Z",
-      "value": 0.005
-    },
-    {
-      "timestamp": "2026-12-03T01:00:00Z",
-      "value": 0.005
-    },
-    {
-      "timestamp": "2026-12-03T00:45:00Z",
-      "value": 0.003
-    },
-    {
-      "timestamp": "2026-12-03T00:30:00Z",
-      "value": 0.002
-    },
-    {
-      "timestamp": "2026-12-03T00:15:00Z",
-      "value": 0.001
-    },
-    {
-      "timestamp": "2026-12-03T00:00:00Z",
-      "value": -0.0
-    },
-    {
-      "timestamp": "2026-12-02T23:45:00Z",
-      "value": -0.002
-    },
-    {
-      "timestamp": "2026-12-02T23:30:00Z",
-      "value": -0.002
     }
   ],
   "farmoor_history": [
+    {
+      "timestamp": "2026-12-17T01:15:00Z",
+      "value": 11.263
+    },
+    {
+      "timestamp": "2026-12-17T01:00:00Z",
+      "value": 11.305
+    },
+    {
+      "timestamp": "2026-12-17T00:45:00Z",
+      "value": 11.255
+    },
+    {
+      "timestamp": "2026-12-17T00:30:00Z",
+      "value": 11.239
+    },
+    {
+      "timestamp": "2026-12-17T00:15:00Z",
+      "value": 11.254
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "value": 11.237
+    },
+    {
+      "timestamp": "2026-12-16T23:45:00Z",
+      "value": 11.208
+    },
+    {
+      "timestamp": "2026-12-16T23:30:00Z",
+      "value": 11.198
+    },
+    {
+      "timestamp": "2026-12-16T23:15:00Z",
+      "value": 11.336
+    },
     {
       "timestamp": "2026-12-16T23:00:00Z",
       "value": 11.265
@@ -16312,42 +16348,6 @@
     {
       "timestamp": "2026-12-03T01:45:00Z",
       "value": 17.028
-    },
-    {
-      "timestamp": "2026-12-03T01:30:00Z",
-      "value": 16.995
-    },
-    {
-      "timestamp": "2026-12-03T01:15:00Z",
-      "value": 16.989
-    },
-    {
-      "timestamp": "2026-12-03T01:00:00Z",
-      "value": 16.919
-    },
-    {
-      "timestamp": "2026-12-03T00:45:00Z",
-      "value": 16.96
-    },
-    {
-      "timestamp": "2026-12-03T00:30:00Z",
-      "value": 16.854
-    },
-    {
-      "timestamp": "2026-12-03T00:15:00Z",
-      "value": 16.777
-    },
-    {
-      "timestamp": "2026-12-03T00:00:00Z",
-      "value": 16.704
-    },
-    {
-      "timestamp": "2026-12-02T23:45:00Z",
-      "value": 16.672
-    },
-    {
-      "timestamp": "2026-12-02T23:30:00Z",
-      "value": 16.687
     }
   ]
 }
